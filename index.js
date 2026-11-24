@@ -40,9 +40,7 @@
 
 
 //  - PASO 1 - //
-// Conectar a la api para traer todos los productos o la cantidad x parametro
-// le paso el array completo a la funcion para crear las cards CrearPLP
-
+// Conectar a la api para traer todos/algunos de los productos
 
 // MockupAPI: https://6afc6f35892984c4494b9624.mockapi.io/api/tpfinal/productos
 const apiUrl = "https://6afc6f35892984c4494b9624.mockapi.io/api/tpfinal/";
@@ -52,7 +50,6 @@ function obtenerProductos(cantidad = 3) {
     fetch(endpointProductos)
         .then((response) => response.json())
         .then((data) => {
-            // const productos = JSON.stringify(data);
             // Para la pagina principal, controlo la cantidad de productos a mostrar
             if (cantidad > 0) {
                 data = data.slice(0, cantidad);
@@ -61,8 +58,8 @@ function obtenerProductos(cantidad = 3) {
             }
             crearPLP(data);
         })
-        .catch((error) => { console.error("Error al obtener los productos, verifique la conexión:", error); });
-    }
+        .catch((error) => { console.error("Error al obtener los productos:", error); });
+}
 
 
 
@@ -73,22 +70,22 @@ function obtenerProductos(cantidad = 3) {
 
 
 function crearPLP(listaProductos) {
-        const contenedor = document.getElementById("contenedor-productos");
-        let html = "";
-    
-        contenedor.innerHTML = "";
-    
-        // variable para obtener la ubicacion donde estoy parado actualmente para completar la ruta completa para traer la imagen
-        // Issue #1 - notas.md
-        const rutaBase = window.location.pathname.includes("/pages/") ? "../img/" : "./img/";
-     
-    
-        listaProductos.map((producto) => {
-            html += `
+    const contenedor = document.getElementById("contenedor-productos");
+    let html = "";
+
+    // contenedor.innerHTML = "";
+
+    // variable para obtener la ubicacion donde estoy parado actualmente para completar la ruta completa para traer la imagen
+    // Issue #1 - notas.md
+    const rutaBase = window.location.pathname.includes("/pages/") ? "../img/" : "./img/";
+
+
+    listaProductos.map((producto) => {
+        html += `
           <article class="producto-card">
             <div class="card-imagen">
                 ${producto.tipobadge === "oferta" ? `<span class="badge oferta">${producto.badge}</span>`
-                    : `<span class="badge">${producto.badge}</span>`}
+                : `<span class="badge">${producto.badge}</span>`}
                 <img src="${rutaBase}${producto.imagen}" alt="${producto.titulo}">
             </div>
             <div class="card-contenido">
@@ -103,11 +100,13 @@ function crearPLP(listaProductos) {
             </div>
           </article>
         `;
-            contenedor.innerHTML = html;
-            catchEventos(listaProductos);
-        });
-    }
-    
+        
+        contenedor.innerHTML = html;
+        
+        catchEventos(listaProductos);
+    });
+}
+
 function catchEventos(listaProductos) {
     listaProductos.forEach(producto => {
 

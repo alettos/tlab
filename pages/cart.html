@@ -88,7 +88,7 @@
 
         <!-- ==================== TABLA CARRITO ==================== -->
         <section id="cart" class="section-p1">
-            <table width="100%">
+            <table id="tabla_carrito" width="100%">
                 <thead>
                     <tr>
                         <td>ELIMINAR</td>
@@ -101,19 +101,11 @@
                 </thead>
                 <tbody id="tabla_carrito">
                     <tr>
-                        <td>
-                            <button class="remove-btn">
-                                x
-                                <!-- <i class="fa-solid fa-xmark">x</i> -->
-                            </button>
-                        </td>
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td>
-                            <input type="number" value="${producto.cantidad}" min="1" class="cantidad-producto"
-                                data-id="${producto.idx}">
-                        </td>
+                        <td></td>
+                        <td></td>
                         <td></td>
                     </tr>
                 </tbody>
@@ -125,8 +117,8 @@
             <div id="coupon">
                 <h3>Aplicar Cupón</h3>
                 <div>
-                    <input type="text" placeholder="Ingresa tu cupón">
-                    <button class="normal">Aplicar</button>
+                    <input type="text" placeholder="Ingresa tu cupón" id="txtCupon">
+                    <button class="normal" id="btnAplicarCupon">Aplicar</button>
                 </div>
             </div>
             <div id="subtotal">
@@ -141,11 +133,15 @@
                         <td>Gratis</td>
                     </tr>
                     <tr>
+                        <td><strong>Cupon Aplicado</strong></td>
+                        <td><strong id="cupon-aplicado">$0.00</strong></td>
+                    </tr>
+                    <tr>
                         <td><strong>Total</strong></td>
                         <td><strong id="total">$0.00</strong></td>
                     </tr>
                 </table>
-                <button class="normal">Proceder al pago</button>
+                <button class="normal" id="btnChekout">Proceder al pago</button>
             </div>
         </section>
 
@@ -185,6 +181,9 @@
             <p>© 2026, Comision 26238 | Talento Tech</p>
         </div>
     </footer>
+
+    
+
 
     <script src="../index.js"></script>
     <script src="../scripts/cart.js"></script>

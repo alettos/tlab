@@ -22,6 +22,7 @@
 .hdr-cart {
     display: block;
     background-color: var(--color-pri);
+    background-image: linear-gradient(to bottom, var(--color-darkteal) 1%, var(--color-pri) 40%, var(--color-pri) 70%);
 }
 
 
@@ -80,7 +81,7 @@
 }
 
 #cart table thead {
-    border: 1px solid #e2e9e1;
+    border: 1px solid var(--color-darkteal);
     border-left: none;
     border-right: none;
 }
@@ -96,16 +97,16 @@
     padding-top: 15px;
 }
 
+
 #cart table tbody td {
     font-size: 13px;
+    border-bottom: 1px solid var(--color-smoke);
 }
 
-/* Remove Button Styling */
 .remove-btn {
     background-color: transparent;
-    border: 1px solid #dc3545;
-    /* Red color for remove */
-    color: #dc3545;
+    border: 1px solid var(--color-RojoPetalo);
+    color: var(--color-RojoPetalo);
     border-radius: 50%;
     width: 30px;
     height: 30px;
@@ -118,7 +119,7 @@
 }
 
 .remove-btn:hover {
-    background-color: #dc3545;
+    background-color: var(--color-RojoPetalo);
     color: white;
 }
 
@@ -133,7 +134,7 @@
 #coupon,
 #subtotal {
     width: 48%;
-    border: 1px solid #e2e9e1;
+    border: 1px solid var(--color-smoke);
     padding: 30px;
 }
 
@@ -146,17 +147,21 @@
     width: 60%;
     padding: 10px 20px;
     outline: none;
-    border: 1px solid #e2e9e1;
+    border: 1px solid var(--color-smoke);
     margin-right: 10px;
 }
 
 #coupon button.normal {
-    background-color: #088178;
+    background-color: var(--color-MarronEspresso);
     color: #fff;
     padding: 10px 20px;
     border: none;
     cursor: pointer;
     font-weight: 600;
+}
+
+#coupon button.normal:hover {
+    background-color: var(--color-Vainilla);
 }
 
 #subtotal table {
@@ -167,7 +172,7 @@
 
 #subtotal table td {
     padding: 10px 0;
-    border: 1px solid #e2e9e1;
+    border: 1px solid var(--color-smoke);
     padding-left: 10px;
 }
 
@@ -176,7 +181,7 @@
 }
 
 #subtotal button.normal {
-    background-color: #088178;
+    background-color: var(--color-MarronEspresso);
     color: #fff;
     padding: 12px 20px;
     border: none;
@@ -185,6 +190,38 @@
     width: 100%;
     font-size: 1rem;
 }
+
+#subtotal button.normal:hover {
+    background-color: var(--color-Vainilla);
+}
+
+.control-numerico {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.control-numerico input {
+    width: 50px;
+    text-align: center;
+    padding: 5px;
+}
+
+.btn-sumar, .btn-restar {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    background: #f5f5f5;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Ocultar flechas nativas del navegador para estilo personalizado */
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+}
+
 
 
 /* Responsive  */
