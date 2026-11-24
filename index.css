@@ -726,26 +726,70 @@ html {
 .ftr-cnt {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr, 30px);
     background-color: var(--color-CloudDancer);
 }
 
-.ftr-nav {
-    grid-column: 1;
-    grid-row: 2;
+.ftr-cto {
+    vertical-align: auto;
     text-align: left;
-    vertical-align: middle;
+    padding: 10px 0px;    
+}
+
+.ftr-nav {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: left;
+    vertical-align: auto;
     padding: 10px 0px;
 }
 
 .ftr-autor {
-    grid-column: 1;
-    grid-row: 3;
+    grid-column: 1/3;
+    grid-row: 2;
+    border-top: solid 2px var(--color-darkteal);
+    padding: 5px;
 }
 
-.ftr-map {
-    grid-column: 2 / 3;
+/* .ftr-map {
+    grid-column: 4 / 6;
     grid-row: 1/3;
-    
+    border: solid 2px;
+    border-radius: 10px;
+    ;
+
+} */
+
+  /* Estilo y filtro oscuro para el mapa */
+.ftr-map {
+    grid-column: 3/3;
+    width: 100%;
+    height: 280px;
+    border-radius: 16px;
+    overflow: hidden;
+    /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3); */
+    border: 1px solid #374151;
+}
+
+.fter-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    /* Convierte el mapa claro de Google en modo oscuro */
+    filter: grayscale(100%) invert(92%) contrast(85%);
+}
+
+/* ============================================================
+   PAGE:    index.html
+   TAGS:    main
+   DESC:    Main - Suscripcion Form
+   ============================================================ */
+
+.main-cto {
+    display: flex;
+    background-color: white;
+    border: solid 3px black;
+    width: 100%;
+    height: 100px; 
 
 }
