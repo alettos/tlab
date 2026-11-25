@@ -46,13 +46,23 @@
 const apiUrl = "https://6afc6f35892984c4494b9624.mockapi.io/api/tpfinal/";
 const endpointProductos = "https://6afc6f35892984c4494b9624.mockapi.io/api/tpfinal/productos";
 
-function obtenerProductos(cantidad = 3) {
+
+
+function obtenerProductos() {
     fetch(endpointProductos)
         .then((response) => response.json())
         .then((data) => {
-            // Para la pagina principal, controlo la cantidad de productos a mostrar
-            if (cantidad > 0) {
-                data = data.slice(0, cantidad);
+            // Obtengo dataset.limite para controlar la cantidad de productos a mostrar
+            const contenedor = document.getElementById("contenedor-productos");
+            console.log(contenedor);
+            const limite = Number(contenedor.dataset.limite) || 0;
+            console.log (limite);
+            if (contenedor) {
+                const limite = Number(contenedor.dataset.limite) || 0;
+            }
+            
+            if (limite > 0) {
+                data = data.slice(0, limite);
             } else {
                 data = data;
             }
@@ -147,9 +157,8 @@ function addCart(producto) {
 
 }
 
-obtenerProductos(3);
 
 
-// crearPLP(productos);
+obtenerProductos();
 
 

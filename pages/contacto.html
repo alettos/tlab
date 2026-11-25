@@ -66,28 +66,146 @@
             </div>
         </section>
     </main>
-    <footer class="ftr-cnt">
-        <div class="ftr-scl">
-            <i class="fab fa-instagram"></i>
-            <i class="fab fa-twitter"></i>
-            <i class="fab fa-facebook"></i>
-            <i class="fab fa-google-plus-g"></i>
-            <i class="fab fa-font-awesome"></i>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer-mapa">
+    <div class="footer-contenedor">
+        
+        <!-- Columna de Información -->
+        <div class="footer-info">
+        <h3>Aqui...</h3>
+        <p class="footer-desc">Estamos en el centro de la ciudad.</p>
+        
+        <ul class="footer-datos">
+            <li><strong>Dirección:</strong> Av. Principal 1234, Local 5</li>
+            <li><strong>Horarios:</strong> Lun a Vie de 9:00 a 18:00 hs</li>
+            <li><strong>Teléfono:</strong> <a href="tel:+5491100000000">+54 9 11 0000-0000</a></li>
+        </ul>
+
+        <div class="footer-links">
+            <a href="../index.html">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#privacidad">Privacidad</a>
         </div>
-        <div class="ftr-pay">
-            <i class="fab fa-cc-visa"></i>
-            <i class="fab fa-cc-amex"></i>
-            <i class="fab fa-cc-mastercard"></i>
         </div>
-        <div class="site-autor">
-            <div>
-                <img src="../img/icons8-html-5-48.png" alt="HTML" width="24" height="24">
-                <img src="../img/icons8-css3-48.png" alt="CSS" width="24" height="24">
-                <img src="../img/icons8-javascript-48.png" alt="JS" width="24" height="24">
-            </div>
-            <small>Talento Tech 2026 - (Comision 26238) - Alejandro A. Lettos</small>
+
+        <!-- Columna del Mapa -->
+        <div class="footer-mapa-box">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d807.0905953788357!2d-58.73920206254378!3d-38.554398030800556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1795537030926!5m2!1ses!2sar" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación del local">
+        </iframe>
         </div>
+
+    </div>
+    <div class="footer-copy">
+        <small>Talento Tech 2026 - (Comision 26238) - Alejandro A. Lettos</small>
+    </div>
     </footer>
+
+    <style>
+    .footer-mapa {
+        background-color: #111827;
+        color: #f3f4f6;
+        font-family: inherit;
+        padding: 4rem 1.5rem 1.5rem;
+    }
+
+    .footer-contenedor {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .footer-info h3 {
+        font-size: 1.75rem;
+        margin: 0 0 0.75rem;
+        color: #ffffff;
+    }
+
+    .footer-desc {
+        color: #9ca3af;
+        margin-bottom: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .footer-datos {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        font-size: 0.95rem;
+    }
+
+    .footer-datos a {
+        color: #60a5fa;
+        text-decoration: none;
+    }
+
+    .footer-links {
+        display: flex;
+        gap: 1.5rem;
+        border-top: 1px solid #1f2937;
+        padding-top: 1.25rem;
+    }
+
+    .footer-links a {
+        color: #9ca3af;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+        color: #ffffff;
+    }
+
+    /* Estilo y filtro oscuro para el mapa */
+    .footer-mapa-box {
+        width: 100%;
+        height: 280px;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        border: 1px solid #374151;
+    }
+
+    .footer-mapa-box iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        /* Convierte el mapa claro de Google en modo oscuro */
+        /* filter: grayscale(100%) invert(92%) contrast(85%); */
+    }
+
+    .footer-copy {
+        text-align: center;
+        color: #6b7280;
+        font-size: 0.85rem;
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid #1f2937;
+    }
+
+    /* Adaptación a celulares */
+    @media (max-width: 768px) {
+        .footer-contenedor {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        }
+        .footer-mapa-box {
+        height: 220px;
+        }
+    }
+    </style>
 </body>
 
 </html>

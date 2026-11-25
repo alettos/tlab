@@ -1,0 +1,267 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: system-ui, -apple-system, sans-serif;
+background-color: #f9fafb;
+color: #111827;
+}
+
+.tienda-hdr-cnt {
+    /* tamaño y posicionamiento */
+    width: 100%;
+    height:auto;
+    /* min-height: 100vh; */
+    position: relative;
+
+
+    /* tipo de display */
+    display: grid;
+    grid-template-rows: 48px 70px auto;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0px;
+
+    /* estilos de fondo y transiciones */
+    color: var(--color-iceblue);
+    /* background-image: linear-gradient(rgba(19, 15, 13, 0.45), rgba(19, 15, 13, 0.65)), url('img/hero9.webp'); */
+    background-color:#111827;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* margin-bottom: 40px; */
+
+}
+
+.tienda-hero-cnt {
+    grid-row: 3;
+    grid-column: 1/3;
+    width: 100%;
+    height: 100%;
+    /* display: flex;
+    flex-direction: column; */
+    /* justify-content: flex-end; */
+    /* align-items: top; */
+    /* text-align: flex-start; */
+    padding: 1rem;
+
+}
+
+.tienda-hero-txt {
+    display:inline;
+}
+
+.catalogo-seccion {
+max-width: 1200px;
+margin: 0 auto;
+padding: 2.5rem 1.5rem;
+}
+
+/* Header superior */
+.catalogo-header {
+display: flex;
+justify-content: space-between;
+align-items: flex-end;
+margin-bottom: 2rem;
+padding-bottom: 1rem;
+border-bottom: 1px solid #e5e7eb;
+gap: 1rem;
+flex-wrap: wrap;
+}
+
+.catalogo-header h1 {
+font-size: 1.75rem;
+font-weight: 700;
+}
+
+.resultados-texto {
+color: #6b7280;
+font-size: 0.9rem;
+margin-top: 0.25rem;
+}
+
+.ordenar-select {
+padding: 0.6rem 1rem;
+border-radius: 8px;
+border: 1px solid #d1d5db;
+background-color: #ffffff;
+font-size: 0.9rem;
+color: #374151;
+cursor: pointer;
+}
+
+/* Layout principal: Filtros + Grid */
+.catalogo-layout {
+display: grid;
+grid-template-columns: 240px 1fr;
+gap: 2rem;
+align-items: start;
+}
+
+/* Sidebar de filtros */
+.catalogo-filtros {
+background: #ffffff;
+padding: 1.5rem;
+border-radius: 12px;
+border: 1px solid #e5e7eb;
+}
+
+.filtro-grupo {
+margin-bottom: 1.5rem;
+}
+
+.filtro-grupo:last-child {
+margin-bottom: 0;
+}
+
+.filtro-grupo h3 {
+font-size: 0.95rem;
+margin-bottom: 0.75rem;
+color: #111827;
+}
+
+.filtro-grupo label {
+display: flex;
+align-items: center;
+gap: 0.5rem;
+font-size: 0.9rem;
+color: #4b5563;
+margin-bottom: 0.5rem;
+cursor: pointer;
+}
+
+/* Cuadrícula responsiva automática */
+.productos-grid {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+gap: 1.5rem;
+}
+
+/* Tarjeta de producto */
+.producto-card {
+background: #ffffff;
+border-radius: 12px;
+border: 1px solid #e5e7eb;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.1);
+}
+
+.producto-img-box {
+position: relative;
+width: 100%;
+aspect-ratio: 1 / 1;
+background-color: #f3f4f6;
+overflow: hidden;
+}
+
+.producto-img-box img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.3s ease;
+}
+
+.producto-card:hover .producto-img-box img {
+transform: scale(1.05);
+}
+
+.badge-oferta, .badge-nuevo {
+position: absolute;
+top: 10px;
+left: 10px;
+padding: 0.25rem 0.6rem;
+border-radius: 6px;
+font-size: 0.75rem;
+font-weight: 600;
+z-index: 2;
+}
+
+.badge-oferta {
+background-color: #ef4444;
+color: #ffffff;
+}
+
+.badge-nuevo {
+background-color: #111827;
+color: #ffffff;
+}
+
+.producto-info {
+padding: 1.25rem;
+display: flex;
+flex-direction: column;
+flex-grow: 1;
+}
+
+.producto-cat {
+font-size: 0.75rem;
+text-transform: uppercase;
+letter-spacing: 0.05em;
+color: #6b7280;
+margin-bottom: 0.25rem;
+}
+
+.producto-titulo {
+font-size: 1rem;
+font-weight: 600;
+color: #111827;
+margin-bottom: 0.75rem;
+line-height: 1.3;
+}
+
+.producto-precio-row {
+display: flex;
+align-items: baseline;
+gap: 0.5rem;
+margin-top: auto;
+margin-bottom: 1rem;
+}
+
+.precio-actual {
+font-size: 1.15rem;
+font-weight: 700;
+color: #111827;
+}
+
+.precio-antes {
+font-size: 0.85rem;
+color: #9ca3af;
+text-decoration: line-through;
+}
+
+.btn-comprar {
+width: 100%;
+padding: 0.65rem;
+background-color: #111827;
+color: #ffffff;
+border: none;
+border-radius: 8px;
+font-size: 0.9rem;
+font-weight: 500;
+cursor: pointer;
+transition: background-color 0.2s;
+}
+
+.btn-comprar:hover {
+background-color: #374151;
+}
+
+/* Responsive para tablets y celulares */
+@media (max-width: 768px) {
+.catalogo-layout {
+    grid-template-columns: 1fr;
+}
+.productos-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+}
+}

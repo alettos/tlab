@@ -43,7 +43,7 @@
                         <a href="">Lanzamientos</a>
                     </li>
                     <li>
-                        <a href="">Catalogo</a>
+                        <a href="./pages/tienda.html">Catalogo</a>
                     </li>
                     <li>
                         <a href="">Ofertas</a>
@@ -141,7 +141,7 @@
         <section class="main-plp productos-seccion" id="main-plp">
             <h2 class="titulo-seccion">Nuestras Fragancias Destacadas</h2>
 
-            <div class="productos-grid" id="contenedor-productos">
+            <div class="productos-grid" id="contenedor-productos" data-limite="3">
                 <!-- Card 1 -->
                 <!-- <article class="producto-card">
                     <div class="card-imagen">
@@ -203,28 +203,29 @@
         
         <section class="main-blg">
             <div class="blg-cnt">
-                Reseñas / Blog
+                <div class="blg-">
+                    Nombre
+                    Fecha
+                    Puntuacion
+                    Comment
+                </div>
+                
             </div>
         </section>
 
-
-        <section class="main-hook">
-            <div class="hook-cnt">
-                Section Banner Suscripcion
-            </div>
-        </section>
-        
-        
-        <section class="main-cto">
+        <section class="main-cto section-p1">
             <form action="/suscribir" method="POST">
                 <fieldset>
                     <legend>Suscríbete a nuestro boletín</legend>
-                    <p>Recibe las últimas novedades y ofertas directamente en tu correo.</p>
-                    
-                    <label for="email-basic">Correo electrónico:</label>
-                    <input type="email" id="email-basic" name="email" placeholder="tu@correo.com" required>
-                    
-                    <button type="submit">Suscribirme</button>
+                    <div class="form-cnt">
+                        <p>Recibe las últimas novedades y ofertas directamente en tu correo.</p>
+                        <p>Ingresa tu correo electronico:</p>
+                        <div class="form-input">
+                            <!-- <label for="email-basic">Correo electrónico:</label> -->
+                            <input type="email" id="email-basic" name="email" placeholder="tu@correo.com" required>
+                            <button class="btn-agregar" type="submit">Suscribirme</button>
+                        </div>
+                    </div>
                 </fieldset>
             </form>
         </section>
@@ -264,18 +265,18 @@
             <br>
             <a href="./pages/cart.html">Ver Carrito</a>
             <br>
-            <a href="#">Ayuda</a>
+            <a href="./pages/contacto.html">Formulario de Contacto</a>
         </div>
         <div class="ftr-autor">
             <div>
-                <img src="../img/icons8-html-5-48.png" alt="HTML Logo" width="24" height="24">
-                <img src="../img/icons8-css3-48.png" alt="CSS Logo" width="24" height="24">
-                <img src="../img/icons8-javascript-48.png" alt="JS Logo" width="24" height="24">
+                <img src="img/icons8-html-5-48.png" alt="HTML Logo" width="24" height="24">
+                <img src="img/icons8-css3-48.png" alt="CSS Logo" width="24" height="24">
+                <img src="img/icons8-javascript-48.png" alt="JS Logo" width="24" height="24">
             </div>
             <small>Talento Tech 2026 - (Comision 26238) - Alejandro A. Lettos</small>
         </div>
         <div class="ftr-map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d807.0905953788357!2d-58.73920206254378!3d-38.554398030800556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1795537030926!5m2!1ses!2sar" 
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d690.3818082767717!2d-58.38182492206098!3d-34.6034576711723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sar!4v1795608047296!5m2!1ses!2sar"
                 width="600"
                 height="450"
                 style="border:0;"
@@ -283,7 +284,6 @@
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin">
             </iframe>
-
         </div>
     </footer>
 

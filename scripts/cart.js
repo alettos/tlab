@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => cargarProductosCarrito());
 
 const endpointCupones = "https://6afc6f35892984c4494b9624.mockapi.io/api/tpfinal/cupones";

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="../css/tienda.css">
+    <link rel="icon" type="image/svg+xml" href="../img/tlab.png">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <title>Catalogo de Productos</title>
+</head>
+<body>
+    <header class="tienda-hdr-cnt showme_rojo">
+        <div class="trow-cnt">
+            <div class="trow-brand">
+                °° Talento Tech °°
+            </div>
+        </div>
+
+        <nav class="nav-cnt">
+            <button class="mnu-ham" id="mnuHam">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="mnu-lgo">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-house preview-icon">
+                        <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                        <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    </svg>
+                </a>
+            </div>
+            <div class="mnu-cnt">
+                <ul class="mnu-lst">
+                    <li>
+                        <a href="">Lanzamientos</a>
+                    </li>
+                    <li>
+                        <a href="#">Catalogo</a>
+                    </li>
+                    <li>
+                        <a href="">Ofertas</a>
+                    </li>
+                    <li>
+                        <a href="">Comentarios</a>
+                    </li>
+                    <li>
+                        <a href="../pages/contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="mnu-cart mnu-der">
+                <!-- Icono Login -->
+                <a href="../pages/login.html">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-user preview-icon">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                <!-- Icono Carrito -->
+                <a href="../pages/cart.html">
+                    <svg aria-hidden="true" fill="none" height="22" viewBox="0 0 21 22" width="21"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M6.41347 20C5.95753 20 5.56885 19.8319 5.24742 19.4956C4.926 19.1593 4.76528 18.755 4.76528 18.2828C4.76528 17.8106 4.92762 17.408 5.25229 17.0751C5.57698 16.7422 5.96728 16.5757 6.4232 16.5757C6.87914 16.5757 7.26782 16.7439 7.58925 17.0801C7.91067 17.4164 8.07139 17.8207 8.07139 18.2929C8.07139 18.7651 7.90905 19.1677 7.58438 19.5006C7.25969 19.8335 6.86939 20 6.41347 20ZM15.5971 20C15.1411 20 14.7525 19.8319 14.431 19.4956C14.1096 19.1593 13.9489 18.755 13.9489 18.2828C13.9489 17.8106 14.1112 17.408 14.4359 17.0751C14.7606 16.7422 15.1509 16.5757 15.6068 16.5757C16.0628 16.5757 16.4514 16.7439 16.7729 17.0801C17.0943 17.4164 17.255 17.8207 17.255 18.2929C17.255 18.7651 17.0927 19.1677 16.768 19.5006C16.4433 19.8335 16.053 20 15.5971 20ZM5.22446 4.30538L7.74996 9.72716H14.3622L17.232 4.30538H5.22446ZM4.53569 2.8786H18.0603C18.4118 2.8786 18.6792 3.04506 18.8626 3.37797C19.046 3.71089 19.0458 4.0438 18.8621 4.37672L15.7627 10.1552C15.5943 10.4564 15.3757 10.6982 15.107 10.8805C14.8382 11.0628 14.544 11.1539 14.2244 11.1539H7.26782L5.98211 13.627H17.255V15.0538H6.18874C5.54589 15.0538 5.08288 14.8319 4.79972 14.388C4.51656 13.9441 4.52039 13.4447 4.8112 12.8899L6.28058 10.0839L2.79081 2.42678H1V1H3.68621L4.53569 2.8786Z"
+                            fill="currentColor">
+                        </path>
+                    </svg>
+                </a>
+            </div>
+            <!-- <div class="mobile">
+                <a href="pages/carrito.html">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                </a>
+                <a href="index.html">
+                    <i id="mnu-h" class="fas fa-outdent"></i>
+                </a>
+            </div> -->
+        </nav>
+
+        <!-- ==================== HERO ==================== -->
+        <section class="tienda-hero-cnt">
+            <div class="tienda-hero-txt">
+                <br>
+                <h1 class="txt-fx1">Explora nuestro catalogo de productos.</h1>
+                <br>
+            </div>
+        </section>
+    </header>
+
+    <main>
+
+        <section class="catalogo-seccion">
+        <!-- Barra superior -->
+        <header class="catalogo-header">
+            <div>
+            <h1>Nuestros Productos</h1>
+            <p class="resultados-texto">Mostrando <span id="prod-cantidad">6</span> productos</p>
+            </div>
+            <select class="ordenar-select" aria-label="Ordenar productos">
+                <option value="relevancia">Ordenar por: Relevancia</option>
+                <option value="menor-precio">Precio: Menor a Mayor</option>
+                <option value="mayor-precio">Precio: Mayor a Menor</option>
+            </select>
+        </header>
+
+        <div class="catalogo-layout">
+            <!-- Barra lateral de filtros -->
+            <aside class="catalogo-filtros">
+            <div class="filtro-grupo">
+                <h3>Categorías</h3>
+                <label><input type="checkbox" checked> Todos</label>
+                <label><input type="checkbox"> Amber</label>
+                <label><input type="checkbox"> Gourmand</label>
+                <label><input type="checkbox"> Fresh</label>
+                <label><input type="checkbox"> Fruity</label>
+                <label><input type="checkbox"> Woody</label>
+                <label><input type="checkbox"> Oriental</label>
+            </div>
+
+            <div class="filtro-grupo">
+                <h3>Disponibilidad</h3>
+                <label><input type="checkbox"> En stock</label>
+                <label><input type="checkbox"> En oferta</label>
+            </div>
+            </aside>
+
+            <!-- Grilla de productos -->
+
+
+            <main class="productos-grid" id="contenedor-productos" data-limite="0">
+            
+            <!-- Tarjeta 1 -->
+            <article class="producto-card">
+                <div class="card-imagen">
+                <span class="badge">-15%</span>
+                <img src="https://unsplash.com" alt="Reloj Minimalista">
+                </div>
+                <div class="card-contenid">
+                <span class="producto-categoria">Accesorios</span>
+                <h2 class="producto-titulo">Reloj Minimalista Negro</h2>
+                <p class="producto-descripcion">the woody and masculine notes of patchouli imbued with bourbon vanilla vibrate with intensity.</p>
+                <p class="producto-marca">thierrymugler</p>
+                <div class="card-footer">
+                    <span class="producto-precio">$89.000</span>
+                </div>
+                <button class="btn-agregar" type="button" data-id="cart-prodidx-1">Agregar</button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="producto-card">
+                <div class="card-imagen">
+                <span class="badge">-15%</span>
+                <img src="https://unsplash.com" alt="Reloj Minimalista">
+                </div>
+                <div class="card-contenid">
+                <span class="producto-categoria">Accesorios</span>
+                <h2 class="producto-titulo">Reloj Minimalista Negro</h2>
+                <p class="producto-descripcion">the woody and masculine notes of patchouli imbued with bourbon vanilla vibrate with intensity.</p>
+                <p class="producto-marca">thierrymugler</p>
+                <div class="card-footer">
+                    <span class="producto-precio">$89.000</span>
+                </div>
+                <button class="btn-agregar" type="button" data-id="cart-prodidx-1">Agregar</button>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="producto-card">
+                <div class="card-imagen">
+                <span class="badge">-15%</span>
+                <img src="https://unsplash.com" alt="Reloj Minimalista">
+                </div>
+                <div class="card-contenid">
+                <span class="producto-categoria">Accesorios</span>
+                <h2 class="producto-titulo">Reloj Minimalista Negro</h2>
+                <p class="producto-descripcion">the woody and masculine notes of patchouli imbued with bourbon vanilla vibrate with intensity.</p>
+                <p class="producto-marca">thierrymugler</p>
+                <div class="card-footer">
+                    <span class="producto-precio">$89.000</span>
+                </div>
+                <button class="btn-agregar" type="button" data-id="cart-prodidx-1">Agregar</button>
+                </div>
+            </article>
+
+            </main>
+        </div>
+        </section>
+
+    </main>
+
+    <script src="../index.js"></script>
+    <!-- <script src="../scripts/tienda.js"></script> -->
+</body>
+</html>
