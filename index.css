@@ -245,7 +245,7 @@ html {
 .mnu-ham span {
     width: 25px;
     height: 3px;
-    background-color: white;
+    background-color: var(--color-smoke);
     display: block;
 }
 
@@ -362,7 +362,14 @@ html {
 
 }
 
-
+/* aqui  26/11/2026 */
+.mnu-cnt {
+    display: block; /* Muestra siempre los enlaces */
+    position: static;
+    width: auto;
+    background-color: transparent;
+    padding: 0;
+}
 
 /* ============================================================
    PAGE:    index.html
@@ -482,6 +489,58 @@ html {
     border: none;
     outline: none;
 }
+
+/* ============================================================
+   PAGE:    tienda.html - contacto.html
+   TAGS:    header > content > hero
+   DESC:    Mini HERO - Sección principal
+   ============================================================ */
+
+
+
+.mini-hdr-cnt {
+    /* tamaño y posicionamiento */
+    width: 100%;
+    height:auto;
+    /* min-height: 100vh; */
+    position: relative;
+
+
+    /* tipo de display */
+    display: grid;
+    grid-template-rows: 48px 70px auto;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0px;
+
+    /* estilos de fondo y transiciones */
+    color: var(--color-iceblue);
+    /* background-image: linear-gradient(rgba(19, 15, 13, 0.45), rgba(19, 15, 13, 0.65)), url('img/hero9.webp'); */
+    background-color:#111827;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* margin-bottom: 40px; */
+
+}
+
+.mini-hero-cnt {
+    grid-row: 3;
+    grid-column: 1/3;
+    width: 100%;
+    height: 100%;
+    /* display: flex;
+    flex-direction: column; */
+    /* justify-content: flex-end; */
+    /* align-items: top; */
+    /* text-align: flex-start; */
+    padding: 1rem;
+
+}
+
+.mini-hero-txt {
+    display:inline;
+}
+
 
 
 /* ============================================================
@@ -690,6 +749,7 @@ html {
         grid-template-columns: 1fr;
         padding: 16px;
     }
+   
 }
 
 
@@ -709,11 +769,13 @@ html {
 
     .mnu-lst {
         display: none;
+        flex-direction: col;
     }
 
     .mnu-lgo {
         display: none;
     }
+
 }
 
 

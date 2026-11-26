@@ -1,21 +1,14 @@
 > Issue #1
 > Problema para traer el path de las imagenes segun la ubicacion en los folder
-> en el array guarde dentro de producto.imagen = "img/imagen1.jpg"
-> desde la razi/index.html lo trae sin problemas, pero desde /áges/cart.html no encuentra ese path
-> Solucion: 
-> 1. Cargar solo el nombre del archivo imagen en el array de datos
-> 1. Cargar la ubicacion actual en una variable en cada pagina
-> 2. Completar el src segun corresponde con "../img/img1.jpg" o "./img/img2.jpg"
-
-
-
-
-
+> Solucion Aplicada: 
+> > 1. Cargar la ubicacion actual en una variable en cada pagina
+> > 2. Completar el src segun corresponde con "../img/img1.jpg" o "./img/img2.jpg"
 
 # FEATURES PLUS
 1. TopBar: Banner / Marquee
 2. Vista Rapida de Productos
 3. Busqueda en TopBar o NavBar
+
 
 ## FEATURES BASICAS
 
@@ -29,7 +22,7 @@
 # PAGINAS
 1. Pagina Principal -   (HOME)
 2. Pagina Catalogo  -   (PLP) Product List Page
-3. Pagina Producto  -   (PDP) Product Details Page
+3. --Pagina Producto  -   (PDP) Product Details Page--
 4. Pagina Carrito   -   (CHEKOUT)
 5. Pagina Contacto  -   (CONTACT)
 
@@ -115,6 +108,83 @@
 @media (min-width: 1920px) { }
 
 
-
-
 https://github.com/miguelDocente/proyectoFinal_26238.git
+
+
+
+## Codigo Desechado
+
+Header Anterior cart.html
+
+    <header class="hdr-cart">
+        <div class="trow-cnt">
+            <div class="trow-brand">
+                °° Talento Tech °°
+            </div>
+        </div>
+
+        <nav class="nav-cnt">
+            <button class="mnu-ham" id="mnuHam">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="mnu-lgo">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-house preview-icon">
+                        <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                        <path
+                            d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    </svg>
+                </a>
+            </div>
+            <div class="mnu-cnt">
+                <ul class="mnu-lst">
+                    <li>
+                        <a href="">Lanzamientos</a>
+                    </li>
+                    <li>
+                        <a href="../pages/tienda.html">Catalogo</a>
+                    </li>
+                    <li>
+                        <a href="">Ofertas</a>
+                    </li>
+                    <li>
+                        <a href="">Comentarios</a>
+                    </li>
+                    <li>
+                        <a href="./pages/contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="mnu-cart mnu-der">
+                <!-- Icono Buscar -->
+                <!-- <a href="./pages/busqueda.html">
+                <svg aria-hidden="true" width="15" height="15" viewBox="0 0 15 15" fill="none">
+                    <path stroke="currentColor" stroke-width="1" d="M14.8,13.7L12,11c0.9-1.2,1.5-2.6,1.5-4.2c0-3.7-3-6.8-6.8-6.8S0,3,0,6.8s3,6.8,6.8,6.8c1.6,0,3.1-0.6,4.2-1.5l2.8,2.8c0.1,0.1,0.3,0.2,0.5,0.2s0.4-0.1,0.5-0.2C15.1,14.5,15.1,14,14.8,13.7zM1.5,6.8c0-2.9,2.4-5.2,5.2-5.2S12,3.9,12,6.8S9.6,12,6.8,12S1.5,9.6,1.5,6.8z"></path>
+                </svg>
+                </a> -->
+                <!-- Icono Login -->
+                <a href="./pages/login.html">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-user preview-icon">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                </a>
+            </div>
+            <!-- <div class="mobile">
+                <a href="pages/carrito.html">
+                    <i class="fa-solid fa-shopping-bag"></i>
+                </a>
+                <a href="index.html">
+                    <i id="mnu-h" class="fas fa-outdent"></i>
+                </a>
+            </div> -->
+        </nav>
+

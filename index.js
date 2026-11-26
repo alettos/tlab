@@ -157,8 +157,23 @@ function addCart(producto) {
 
 }
 
+function ContarProductosCarrito() 
+{
+    const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+    const itemsCarrito = carrito.length;
+    const eCarrito = document.querySelector("#mnu-cart-items");
+    if (itemsCarrito !== 0){
+        eCarrito.innerHTML = `
+            <span id="mnu-cart-items">${itemsCarrito}</span>
+            `;
+    } else {
+        eCarrito.innerHTML = `<span id="mnu-cart-items"></span>`;
+    };
+}
+
 
 
 obtenerProductos();
 
+ContarProductosCarrito();
 
